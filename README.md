@@ -59,3 +59,11 @@ contain the address.
 - Every package is signed with the Cutline update key.
 - The application verifies the signature before it installs anything.
 - No update runs without a user action.
+
+## Publishing
+
+Release files are built from the private Cutline repository, signed there, and
+attached to a GitHub release. The manifest is generated with
+`scripts/release-manifest.py` and must name the tag URL. The workflow in
+`.github/workflows/publish-assets.yml` was used once to move the first signed
+files into the v1.1.0 release.
